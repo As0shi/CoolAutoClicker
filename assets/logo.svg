@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1f2b"/>
+      <stop offset="1" stop-color="#090a0f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cursor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c9d1e6"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- фон -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="9.5" y="9.5" width="493" height="493" rx="110.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+
+  <g transform="translate(34 10)">
+  <!-- свечение и волны клика вокруг кончика курсора -->
+  <circle cx="196" cy="180" r="150" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" stroke-linecap="round">
+    <circle cx="196" cy="180" r="52" stroke-width="18"/>
+    <path d="M 103 180 A 93 93 0 0 1 289 180" stroke-width="15" opacity="0.75"/>
+    <path d="M 62 180 A 134 134 0 0 1 330 180" stroke-width="12" opacity="0.4"/>
+  </g>
+
+  <!-- курсор -->
+  <g filter="url(#shadow)">
+    <path d="M196 180 L196 418 L254 364 L294 452 L338 432 L298 346 L378 342 Z"
+          fill="url(#cursor)" stroke="#0b0c12" stroke-width="14" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>
